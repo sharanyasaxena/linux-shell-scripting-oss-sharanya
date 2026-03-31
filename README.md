@@ -153,7 +153,7 @@ chmod +x *.sh
 
 ## 🔗 GitHub Repository
 
-👉 https://github.com/sharanyasaxena/linux-shell-scripting-oss
+👉 https://github.com/sharanyasaxena/linux-shell-scripting-oss-sharanya
 
 ---
 
